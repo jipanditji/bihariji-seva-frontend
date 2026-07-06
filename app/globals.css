@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Tiro+Devanagari+Hindi&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --peacock: #16213e;
+  --gold: #c79a3d;
+  --tulsi: #4b6b47;
+  --kesar: #d97a2b;
+  --sandal: #f7f1e4;
+  --maroon: #7a1f2b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  background-color: var(--sandal);
+  color: var(--peacock);
+}
+
+/* Visible keyboard focus everywhere — required for the multi-step booking flow */
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
